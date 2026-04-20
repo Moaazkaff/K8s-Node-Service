@@ -1,0 +1,24 @@
+{
+  "name": "k8s-node-service",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Moaazkaff/K8s-Node-Service.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Moaazkaff/K8s-Node-Service/issues"
+  },
+  "homepage": "https://github.com/Moaazkaff/K8s-Node-Service#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
