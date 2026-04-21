@@ -6,7 +6,7 @@ const PORT = 3000;
 
 
 app.get('/', (req, res) => {
-  res.send(`Hello from ${os.hostname()}!`);
+  res.send(`Hello from ${os.hostname()}: Version 1.2.0!`);
 });
 
 app.listen(PORT, () => {
